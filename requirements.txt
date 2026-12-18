@@ -1,0 +1,6 @@
+openai
+chromadb
+pypdf
+fastapi
+uvicorn
+gradio>=6,<7
